@@ -2,7 +2,7 @@
 
 QuickCart is a responsive e-commerce portfolio demo built with React. It showcases a product storefront, browser-persisted shopping flows, and a separate demo admin experience. The app uses mock data and does not process real purchases.
 
-> "AI Future Store" is the project branding; the current demo does not include AI-powered features.
+> "AI Future Store" is the project branding; the current demo does not include AI-powered feature.
 
 ## Project overview
 
